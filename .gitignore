@@ -1,0 +1,17 @@
+# Local Claude Code config — contains absolute paths from this machine
+.claude/settings.local.json
+
+# Artwork review contact sheets. These were generated from a phone folder that
+# mixes original work with images saved from the web; they are a private
+# decision aid and must not be published.
+art-review/
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+
+# Python
+__pycache__/
+*.pyc

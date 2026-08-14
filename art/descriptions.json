@@ -1,0 +1,58 @@
+{
+  "_comment": "Optional per-file metadata for the gallery. Keys are filenames inside art/. 'alt' is a factual visual description used for accessibility. 'title' is only set when a real title is known - leave it out rather than inventing one. Files with no entry still appear in the gallery; they just get a neutral description.",
+
+  "WhatsApp Image 2026-08-10 at 4.58.47 PM (1).jpeg": {
+    "alt": "Sketchbook drawing of a figure with dark hair in a brown and red jacket, a red pen resting on the page."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.47 PM.jpeg": {
+    "alt": "Coloured illustration of a woman with lilac hair crowned with pink flowers and butterflies."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.48 PM (1).jpeg": {
+    "alt": "Digital illustration of a mermaid couple embracing underwater in blue and violet tones."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.48 PM (2).jpeg": {
+    "alt": "Ink drawing of a character in a sketchbook, lettered HIMIKO TOGA down the page."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.48 PM (3).jpeg": {
+    "alt": "Ink drawing with red wash of a reclining figure."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.48 PM.jpeg": {
+    "alt": "Painting of a face with blue hair and a peacock feather, framed by many multicoloured hands."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.49 PM (1).jpeg": {
+    "alt": "Watercolour painting of Ganesha in pink and gold tones."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.49 PM (2).jpeg": {
+    "alt": "Ink drawing of a figure with flame details beneath a gold sun, in a spiral sketchbook."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.49 PM.jpeg": {
+    "alt": "Graphite sketch of a woman with a bob haircut, arms crossed, wearing a blazer."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.50 PM (1).jpeg": {
+    "alt": "Digital illustration of a woman in a black glittering gown against a dark background."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.50 PM (2).jpeg": {
+    "alt": "Digital illustration of a woman in a red dress and sun hat holding sunflowers in a sunflower field."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.50 PM.jpeg": {
+    "alt": "Digital illustration of a winged figure in violet tones beneath a crescent halo."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.51 PM (1).jpeg": {
+    "alt": "Layered illustration of large eyes above an armoured figure on horseback."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.51 PM (2).jpeg": {
+    "alt": "Drawing of a figure holding a glowing blue sword, on dark paper in a sketchbook."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.51 PM.jpeg": {
+    "alt": "Digital illustration of three women in orange, white and green traditional dress."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.52 PM (1).jpeg": {
+    "alt": "Drawing of a figure with glowing blue eye detail on a dark ground."
+  },
+  "WhatsApp Image 2026-08-10 at 4.58.52 PM.jpeg": {
+    "alt": "Watercolour painting of a deity in orange tones with Devanagari lettering below, brushes beside the page."
+  },
+  "WhatsApp Image 2026-08-10 at 4.59.14 PM.jpeg": {
+    "alt": "Ink and graphite drawing of a character with orange-red hair in a spiral sketchbook."
+  }
+}

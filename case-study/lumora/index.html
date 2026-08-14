@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Lumora — Case Study | Karri Amrutha</title>
+<meta name="description" content="The Lumora case study by Karri Amrutha — an AI-powered collaborative learning platform guided by Ailea, an AI learning assistant. UX research, UX design, UI design and design system." />
+<meta property="og:title" content="Lumora — Case Study | Karri Amrutha" />
+<meta property="og:description" content="An AI-powered collaborative learning platform, guided by an AI assistant, Ailea." />
+<meta property="og:type" content="article" />
+<meta name="theme-color" content="#DCEAF4" />
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../styles.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#case-study">Skip to the case study</a>
+
+<div class="cs-progress" id="csProgress" aria-hidden="true"></div>
+
+<header class="cs-bar" id="csBar">
+  <div class="container">
+    <a class="cs-back" href="../../index.html#work" data-portfolio-link>
+      <span class="cs-back-arrow" aria-hidden="true">←</span>
+      <span>Back to portfolio</span>
+    </a>
+    <span class="cs-bar-title">Lumora</span>
+    <a class="cs-pdf" href="../../casestudy.pdf" download="Lumora-Case-Study-Karri-Amrutha.pdf">Download PDF ↗</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="cs-intro">
+    <div class="container">
+      <span class="eyebrow reveal">UX / UI Case Study — Mobile App</span>
+      <h1 class="cs-title reveal">Lumora</h1>
+      <p class="cs-lede reveal">An AI-powered collaborative learning platform, guided by an AI assistant, Ailea.</p>
+      <p class="cs-meta reveal">
+        <span>UX Research</span>
+        <span>UX Design</span>
+        <span>UI Design</span>
+        <span>Design System</span>
+      </p>
+    </div>
+  </section>
+
+  <div class="container">
+    <p class="cs-doc-label">Full Lumora case study</p>
+    <!-- Never a .reveal: this is the page's primary content and must not depend
+         on an IntersectionObserver threshold it is too tall to ever satisfy. -->
+    <article class="cs-doc" id="case-study" aria-label="Lumora case study">
+      <img src="../../assets/case-study/lumora/page-01.jpg" width="1800" height="1750" alt="Lumora case study, opening: the title screen and project overview." />
+      <img src="../../assets/case-study/lumora/page-02.jpg" width="1800" height="1750" alt="" />
+      <img src="../../assets/case-study/lumora/page-03.jpg" width="1800" height="1750" loading="lazy" alt="" />
+      <img src="../../assets/case-study/lumora/page-04.jpg" width="1800" height="1750" loading="lazy" alt="" />
+      <img src="../../assets/case-study/lumora/page-05.jpg" width="1800" height="1750" loading="lazy" alt="" />
+      <img src="../../assets/case-study/lumora/page-06.jpg" width="1800" height="1750" loading="lazy" alt="" />
+      <img src="../../assets/case-study/lumora/page-07.jpg" width="1800" height="1750" loading="lazy" alt="" />
+      <img src="../../assets/case-study/lumora/page-08.jpg" width="1800" height="1750" loading="lazy" alt="" />
+      <img src="../../assets/case-study/lumora/page-09.jpg" width="1800" height="1750" loading="lazy" alt="" />
+      <img src="../../assets/case-study/lumora/page-10.jpg" width="1800" height="1750" loading="lazy" alt="" />
+      <img src="../../assets/case-study/lumora/page-11.jpg" width="1800" height="1750" loading="lazy" alt="" />
+      <img src="../../assets/case-study/lumora/page-12.jpg" width="1800" height="1750" loading="lazy" alt="" />
+      <img src="../../assets/case-study/lumora/page-13.jpg" width="1800" height="1750" loading="lazy" alt="" />
+      <img src="../../assets/case-study/lumora/page-14.jpg" width="1800" height="1750" loading="lazy" alt="" />
+      <img src="../../assets/case-study/lumora/page-15.jpg" width="1800" height="1750" loading="lazy" alt="" />
+      <img src="../../assets/case-study/lumora/page-16.jpg" width="1800" height="1750" loading="lazy" alt="" />
+      <img src="../../assets/case-study/lumora/page-17.jpg" width="1800" height="695" loading="lazy" alt="End of the Lumora case study." />
+    </article>
+  </div>
+
+  <section class="cs-outro">
+    <div class="container">
+      <p class="cs-outro-line reveal">That's Lumora.</p>
+      <div class="cs-outro-actions reveal">
+        <a class="btn btn-primary" href="../../index.html#work" data-portfolio-link>Back to portfolio</a>
+        <a class="link-arrow" href="../../index.html#contact" data-portfolio-link>Say hello →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>© <span id="year"></span> Karri Amrutha</span>
+    <span>Product &amp; UI/UX Designer, Hyderabad</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  /* Reveals — same language as the main portfolio */
+  var revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !reduceMotion) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry, i) {
+        if (entry.isIntersecting) {
+          entry.target.style.transitionDelay = Math.min(i * 50, 200) + "ms";
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
+        }
+      });
+    /* threshold 0 — a ratio-based threshold can never be met by an element
+       taller than the viewport / threshold, which silently hides it forever. */
+    }, { threshold: 0, rootMargin: "0px 0px -5% 0px" });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add("is-visible"); });
+  }
+
+  /* Read-progress bar + auto-hiding bar, mirroring the portfolio's nav behaviour */
+  var bar = document.getElementById("csBar");
+  var progress = document.getElementById("csProgress");
+  var lastY = window.scrollY;
+  var ticking = false;
+
+  function update() {
+    var y = window.scrollY;
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    if (progress) progress.style.transform = "scaleX(" + (max > 0 ? Math.min(y / max, 1) : 0) + ")";
+    if (bar) {
+      if (y > lastY && y > 200) bar.classList.add("is-hidden");
+      else bar.classList.remove("is-hidden");
+    }
+    lastY = y;
+    ticking = false;
+  }
+  window.addEventListener("scroll", function () {
+    if (!ticking) { window.requestAnimationFrame(update); ticking = true; }
+  }, { passive: true });
+  update();
+
+  /* Same veil transition on the way back, so the pages feel like one site. */
+  if (!reduceMotion) {
+    var veil = document.createElement("div");
+    veil.className = "page-veil";
+    veil.setAttribute("aria-hidden", "true");
+    document.body.appendChild(veil);
+
+    document.querySelectorAll("a[data-portfolio-link]").forEach(function (link) {
+      link.addEventListener("click", function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+        e.preventDefault();
+        var href = link.getAttribute("href");
+        var done = false;
+        var go = function () {
+          if (done) return;
+          done = true;
+          window.location.href = href;
+        };
+        veil.classList.add("is-active");
+        veil.addEventListener("transitionend", go, { once: true });
+        setTimeout(go, 500);
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>
