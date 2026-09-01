@@ -1265,3 +1265,99 @@ h1, h2, h3, .display {
   .cs-bar-title { display: none; }
   .cs-doc { border-radius: 8px; }
 }
+
+/* ==========================================================================
+   Second project card + the Nuzzle landing page.
+   Project cards reuse the .lumora-* rules above so both entries in Selected
+   Work stay visually identical; only what is genuinely new lives here.
+   ========================================================================== */
+
+/* Divider between stacked project cards */
+.lumora + .lumora {
+  margin-top: clamp(3rem, 7vh, 4.5rem);
+  padding-top: clamp(2.5rem, 6vh, 3.5rem);
+  border-top: 1px solid var(--line);
+}
+
+.project-index {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: var(--accent-ink);
+}
+
+.project-tagline {
+  margin-top: 0.5rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1rem, 1.6vw, 1.15rem);
+  color: var(--accent-ink);
+  line-height: 1.35;
+}
+
+/* The two case-study routes — image-led cards */
+.cs-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(1.25rem, 3vw, 2rem);
+  max-width: 1080px;
+  margin: clamp(2.5rem, 6vh, 4rem) auto 0;
+}
+.cs-option {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1rem, 2vw, 1.4rem);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg-elevated);
+  color: inherit;
+  transition: transform var(--dur-med) var(--ease),
+              border-color var(--dur-fast) var(--ease),
+              box-shadow var(--dur-med) var(--ease);
+}
+
+/* The cover preview is the card's main visual. The frame clips; the image
+   scales inside it on hover, matching the Lumora card's behaviour. */
+.cs-option-frame {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2000 / 1658;
+  margin: 0.85rem 0 1rem;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+.cs-option-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.7s var(--ease);
+}
+.cs-option:hover .cs-option-frame img,
+.cs-option:focus-visible .cs-option-frame img { transform: scale(1.03); }
+.cs-option:hover, .cs-option:focus-visible {
+  transform: translateY(-4px);
+  border-color: var(--line-strong);
+  box-shadow: 0 26px 54px -30px rgba(23, 43, 58, 0.45);
+}
+.cs-option-index {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+}
+.cs-option .link-arrow { margin-top: auto; }
+.cs-option:hover .link-arrow { background-size: 100% 1px; color: var(--accent-ink); }
+
+@media (max-width: 760px) {
+  .cs-options { grid-template-columns: 1fr; }
+}
