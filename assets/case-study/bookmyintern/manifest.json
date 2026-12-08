@@ -1,0 +1,94 @@
+{
+  "source": "bookMyIntern Casestudy.pdf",
+  "width_pt": 1440.0,
+  "height_pt": 23294.84765625,
+  "scale": 1.25,
+  "cover_pt": 956.0,
+  "slices": [
+    {
+      "file": "page-01.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-02.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-03.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-04.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-05.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-06.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-07.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-08.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-09.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-10.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-11.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-12.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-13.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-14.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-15.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-16.jpg",
+      "w": 1800,
+      "h": 1750
+    },
+    {
+      "file": "page-17.jpg",
+      "w": 1800,
+      "h": 1119
+    }
+  ]
+}
