@@ -15,3 +15,7 @@ desktop.ini
 # Python
 __pycache__/
 *.pyc
+
+# Internal reel-analytics dashboard. Contains client/agency Instagram and
+# YouTube figures; the portfolio repo is public, so this stays local.
+/analytics/

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Social Media Performance Intelligence — Dashboard</title>
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#0b0d10" />
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand">
+      <span class="dot" aria-hidden="true"></span>
+      <h1>Reel Analytics</h1>
+    </div>
+    <div class="topbar-actions">
+      <span class="stamp" id="stamp"></span>
+      <button class="btn" id="exportBtn" type="button">Export CSV</button>
+    </div>
+  </div>
+</header>
+
+<nav class="sourcebar" aria-label="Data source">
+  <div class="wrap">
+    <div class="tabs" id="sourceTabs" role="tablist"></div>
+  </div>
+</nav>
+
+<main class="wrap" id="main">
+
+  <section class="panel" id="overview" aria-labelledby="ov-h">
+    <div class="panel-head">
+      <h2 id="ov-h">Overview</h2>
+      <p class="sub" id="ovSub"></p>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <p class="footnote" id="ovFoot"></p>
+  </section>
+
+  <section class="panel" id="bestPanel" aria-labelledby="best-h">
+    <div class="panel-head"><h2 id="best-h">Best performing</h2></div>
+    <div class="best" id="best"></div>
+  </section>
+
+  <section class="panel" id="chartsPanel" aria-labelledby="ch-h">
+    <div class="panel-head">
+      <h2 id="ch-h">Performance</h2>
+    </div>
+    <div class="chart-grid">
+      <figure class="chart-card">
+        <figcaption>Views per reel</figcaption>
+        <div class="chart" id="chartViews"></div>
+      </figure>
+      <figure class="chart-card">
+        <figcaption>Engagement mix — likes / comments / shares / saves / reposts</figcaption>
+        <div class="chart" id="chartMix"></div>
+      </figure>
+      <figure class="chart-card">
+        <figcaption>Profile visits vs follows</figcaption>
+        <div class="chart" id="chartConv"></div>
+      </figure>
+      <figure class="chart-card">
+        <figcaption>Engagement rate per reel</figcaption>
+        <div class="chart" id="chartRate"></div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="panel" id="tablePanel" aria-labelledby="tb-h">
+    <div class="panel-head">
+      <h2 id="tb-h">Reels</h2>
+      <div class="controls">
+        <input type="search" id="search" placeholder="Search reels…" aria-label="Search reels" />
+        <label class="chk"><input type="checkbox" id="onlyViews" /> <span>Has view data</span></label>
+      </div>
+    </div>
+    <div class="tablewrap">
+      <table class="tbl" id="tbl">
+        <thead><tr id="thead"></tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <p class="footnote" id="tblFoot"></p>
+  </section>
+
+  <section class="panel" id="audiencePanel" aria-labelledby="au-h" hidden>
+    <div class="panel-head"><h2 id="au-h">Audience</h2></div>
+    <div class="aud-grid" id="aud"></div>
+  </section>
+
+  <section class="panel" id="ytPanel" aria-labelledby="yt-h" hidden>
+    <div class="panel-head"><h2 id="yt-h">YouTube channel</h2></div>
+    <div id="ytBody"></div>
+  </section>
+
+  <section class="panel" id="linksPanel" aria-labelledby="lk-h">
+    <div class="panel-head"><h2 id="lk-h">Reel links</h2></div>
+    <div id="links"></div>
+  </section>
+
+  <section class="panel" id="gapsPanel" aria-labelledby="gp-h">
+    <div class="panel-head"><h2 id="gp-h">Data notes &amp; gaps</h2></div>
+    <div id="gaps"></div>
+  </section>
+
+</main>
+
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Reel detail">
+  <div class="drawer-backdrop" data-close></div>
+  <div class="drawer-panel" id="drawerPanel" tabindex="-1"></div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

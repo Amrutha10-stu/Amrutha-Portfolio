@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Social Media Performance Intelligence Dashboard | Karri Amrutha</title>
+<meta name="description" content="Turning social media data into meaningful performance insights — a working analytics dashboard built from real Instagram, Facebook and YouTube exports across three accounts." />
+<meta property="og:title" content="Social Media Performance Intelligence Dashboard | Karri Amrutha" />
+<meta property="og:description" content="Turning social media data into meaningful performance insights." />
+<meta property="og:type" content="article" />
+<meta name="theme-color" content="#DCEAF4" />
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../../styles.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#live">Skip to the live dashboard</a>
+
+<div class="cs-progress" id="csProgress" aria-hidden="true"></div>
+
+<header class="cs-bar" id="csBar">
+  <div class="container">
+    <a class="cs-back" href="../../index.html#work" data-portfolio-link>
+      <span class="cs-back-arrow" aria-hidden="true">&#8592;</span>
+      <span>Back to work</span>
+    </a>
+    <span class="cs-bar-title">Performance Intelligence</span>
+    <a class="cs-pdf" href="dashboard/index.html" target="_blank" rel="noopener">Open dashboard &#8599;</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="cs-intro">
+    <div class="container">
+      <span class="eyebrow reveal">Data Analytics &amp; Dashboard Design</span>
+      <h1 class="cs-title reveal">Social Media Performance<br />Intelligence Dashboard</h1>
+      <p class="cs-lede reveal">Turning social media data into meaningful performance insights.</p>
+      <p class="cs-meta reveal">
+        <span>Data Organisation</span>
+        <span>Analytics Interpretation</span>
+        <span>Dashboard Planning</span>
+        <span>UI Development</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ 1. OVERVIEW ============ -->
+  <section class="pi-section">
+    <div class="container pi-grid">
+      <h2 class="pi-h">Project overview</h2>
+      <div class="pi-body">
+        <p class="pi-lead">A working analytics dashboard built from real platform exports — not a mockup, and not sample data.</p>
+        <p>Performance for three accounts lived in <strong>44 screenshots and two PDF exports</strong> sitting in a phone's camera roll. Every number existed, but no number could be compared against another. This project turned that pile into one queryable surface: 18 reels, three sources, every figure traceable back to the export it came from.</p>
+        <div class="pi-stats">
+          <div><span class="n">44</span><span class="l">source screenshots</span></div>
+          <div><span class="n">2</span><span class="l">PDF exports</span></div>
+          <div><span class="n">3</span><span class="l">accounts, kept separate</span></div>
+          <div><span class="n">18</span><span class="l">reels, de-duplicated</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 2. PROBLEM ============ -->
+  <section class="pi-section pi-alt">
+    <div class="container pi-grid">
+      <h2 class="pi-h">Problem statement</h2>
+      <div class="pi-body">
+        <p>Running several accounts at once makes performance tracking genuinely hard, and not for the reason people expect. The data isn't missing — it's <em>fragmented and mutually incompatible</em>.</p>
+        <ul class="pi-list">
+          <li><strong>One reel spans several screens.</strong> Instagram splits a single reel across Overview, Engagement and Audience tabs. Three screenshots, one reel — and nothing in the image says so.</li>
+          <li><strong>The same metric disagrees with itself.</strong> A reel's follow count reads <em>1,410</em> on the Overview tab and <em>1.4K</em> on Engagement. Same reel, same moment, different precision.</li>
+          <li><strong>Platforms count differently.</strong> Instagram's “Likes and reactions” already includes the Facebook figure. Add them and you have inflated your own numbers.</li>
+          <li><strong>YouTube reports at two scopes.</strong> Some figures are channel-wide, others only apply to Shorts. They sit side by side and look comparable. They aren't.</li>
+          <li><strong>Nothing is comparable across platforms</strong> without deciding, explicitly, what a “view” means on each one.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 3. GOALS ============ -->
+  <section class="pi-section">
+    <div class="container pi-grid">
+      <h2 class="pi-h">Goals &amp; objectives</h2>
+      <div class="pi-body">
+        <ol class="pi-num">
+          <li><span>Preserve every figure exactly as the platform displayed it.</span></li>
+          <li><span>Never invent a value. A missing metric shows <code>N/A</code>, not an estimate.</span></li>
+          <li><span>Keep the three accounts separate — no cross-platform totals.</span></li>
+          <li><span>Make every number traceable to the export it came from.</span></li>
+          <li><span>Define engagement rate once, visibly, and apply it only where the inputs exist.</span></li>
+          <li><span>Keep the data layer separate from the interface so new exports can be added later.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 4. DATA ============ -->
+  <section class="pi-section pi-alt">
+    <div class="container pi-grid">
+      <h2 class="pi-h">Data collection<br />&amp; organisation</h2>
+      <div class="pi-body">
+        <p>Each screenshot was read at full resolution and matched to the reel it belonged to. Where several screenshots described one reel, they were merged into a single record rather than becoming duplicate rows.</p>
+        <p>Two reels on one account sat at <strong>103,125</strong> and <strong>103,703</strong> views with similar watch times — close enough to look like the same reel captured twice. They are separate reels, and treating them as one would have deleted a post from the record.</p>
+        <p>Where a platform displayed a rounded figure — <em>2.8K</em> rather than an exact count — the rounded value was stored as shown and flagged, so the interface can mark it with <code>~</code> and warn that any total containing it is approximate. Precision was never manufactured.</p>
+        <div class="pi-rule">
+          <h3>Engagement rate, defined once</h3>
+          <p class="pi-formula">(likes + comments + shares + saves + reposts) &divide; views</p>
+          <p>Computed only where the view count <em>and</em> all five components are present. Everywhere else the dashboard shows <code>N/A</code> rather than a partial figure dressed up as a complete one.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 5. LIVE DASHBOARD ============ -->
+  <section class="pi-section pi-live" id="live">
+    <div class="container">
+      <div class="pi-live-head">
+        <div>
+          <h2 class="pi-h pi-h-inline">The dashboard</h2>
+          <p class="pi-live-sub">Live and interactive — sort the table, filter it, open any reel, switch accounts, export CSV.</p>
+        </div>
+        <a class="btn btn-primary" href="dashboard/index.html" target="_blank" rel="noopener">Open full dashboard &#8599;</a>
+      </div>
+
+      <div class="pi-frame">
+        <div class="pi-frame-bar" aria-hidden="true">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="pi-frame-title">Reel Analytics</span>
+        </div>
+        <iframe src="dashboard/index.html"
+                title="Social Media Performance Intelligence Dashboard — live, interactive"
+                loading="lazy"></iframe>
+      </div>
+
+      <p class="pi-privacy">
+        <strong>A note on the data.</strong> This public version carries the real metrics, but the two client
+        accounts are anonymised — no handles, brand names, reel links, source filenames or client thumbnails.
+        The art account is my own, so it stays fully attributed. The complete working dashboard, with full
+        provenance down to the originating screenshot, runs privately and is not published.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ 6. STRUCTURE ============ -->
+  <section class="pi-section">
+    <div class="container pi-grid">
+      <h2 class="pi-h">Dashboard structure</h2>
+      <div class="pi-body">
+        <p>Three source tabs, each with its own totals. Nothing sums across them, because a YouTube view and an Instagram view are not the same event.</p>
+        <div class="pi-cards">
+          <article>
+            <h3>Art account</h3>
+            <p>Nine reels with full reel-level performance, engagement analytics, Facebook crossposting splits and per-reel detail.</p>
+          </article>
+          <article>
+            <h3>Agency client — Instagram</h3>
+            <p>Nine reels plus account-level insights: follower readings, demographics by gender, age, country and city.</p>
+          </article>
+          <article>
+            <h3>Client channel — YouTube</h3>
+            <p>Channel-wide and Shorts-only analytics kept apart, with subscriber growth, engaged views, audience mix and top content.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 7. FEATURES ============ -->
+  <section class="pi-section pi-alt">
+    <div class="container pi-grid">
+      <h2 class="pi-h">Key features</h2>
+      <div class="pi-body">
+        <ul class="pi-feat">
+          <li><strong>Overview KPIs</strong> per account, with scope badges where a platform reports at more than one scope.</li>
+          <li><strong>Best-performing identification</strong> across eight dimensions — views, likes, shares, saves, comments, reposts, follows and profile visits.</li>
+          <li><strong>Four interactive charts</strong> — views per reel, a stacked engagement mix, profile visits against follows, and engagement rate.</li>
+          <li><strong>A sortable, searchable table</strong> with a “has view data” filter; every column sorts, and missing values always sort last.</li>
+          <li><strong>Per-reel detail drawer</strong> showing reach, interactions, actions after viewing, and the engagement-rate arithmetic spelled out.</li>
+          <li><strong>CSV export</strong> of whatever the table currently shows, carrying the exact unrounded figures.</li>
+          <li><strong>Data notes &amp; gaps</strong> — an explicit, per-account list of what is missing and why.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 8. PROCESS ============ -->
+  <section class="pi-section">
+    <div class="container pi-grid">
+      <h2 class="pi-h">Design &amp; development<br />process</h2>
+      <div class="pi-body">
+        <p>Built as a static app in plain HTML, CSS and JavaScript with <strong>no framework and no dependencies</strong> — the same stack as this portfolio, so it deploys as files with nothing to install or build.</p>
+        <p>The charts are hand-rolled SVG rather than a charting library. At this data size a library would have added more weight than it saved, and hand-drawing the bars meant each one could carry its own interaction and its own rounding marker.</p>
+        <p>The data layer sits in a single file, entirely separate from the interface. Adding an account or a new batch of exports means editing one array — the UI adapts to whatever it finds, hiding panels for which no data exists.</p>
+        <p class="pi-role"><strong>My role.</strong> I managed the social accounts the data comes from, read and interpreted the analytics, structured the dataset, planned the dashboard and built the interface. The reporting itself is the platforms' — my work is the organisation, interpretation and the tool.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 9. CHALLENGES ============ -->
+  <section class="pi-section pi-alt">
+    <div class="container pi-grid">
+      <h2 class="pi-h">Challenges<br />&amp; solutions</h2>
+      <div class="pi-body">
+        <dl class="pi-ch">
+          <dt>One reel, several screenshots</dt>
+          <dd>Matched by thumbnail and metric fingerprint, then merged. A duplicate-detection pass confirmed all 18 records are distinct.</dd>
+
+          <dt>The same metric at two precisions</dt>
+          <dd>One reel's follows read 1,410 on Overview and “1.4K” on Engagement. The exact figure wins; the rounded flag is dropped only when a precise reading exists.</dd>
+
+          <dt>Instagram and Facebook double-counting</dt>
+          <dd>“Likes and reactions” already contains the Facebook count. The combined total is stored once, with the split shown as context — verified so that <code>IG + FB = total</code> on every crossposted reel.</dd>
+
+          <dt>Channel-wide versus Shorts-only</dt>
+          <dd>YouTube reports both and shows them together. Every figure now carries an explicit scope badge, and the two are never added.</dd>
+
+          <dt>Two reporting windows, one video</dt>
+          <dd>A video appears at 2.6M under a 28-day window and 3M since publish. Both are correct. The dashboard labels each window so the pair never reads as a contradiction.</dd>
+
+          <dt>Genuinely missing data</dt>
+          <dd>Two reels have no view figure because only one tab was captured. They show <code>N/A</code>, are excluded from view totals and rates, and are named in the gaps panel.</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 10. OUTCOME ============ -->
+  <section class="pi-section">
+    <div class="container pi-grid">
+      <h2 class="pi-h">Final outcome</h2>
+      <div class="pi-body">
+        <p class="pi-lead">A dashboard that can be trusted, because it shows its working.</p>
+        <p>Performance that was unreadable across 44 screenshots is now one surface: sortable, filterable, exportable, and honest about what it doesn't know. Every figure matches its source exactly. Nothing was estimated, averaged or filled in.</p>
+        <p>On my own art account it surfaced the kind of finding the raw screenshots hid completely. Of the seven reels with comparable data, the <strong>most-viewed one has the lowest engagement rate</strong> — 7.4M views at 2.91% — while a reel with 2.6&times; fewer views engages six times harder at 17.62%. Reach and resonance are not the same thing, and the dashboard is what made that visible.</p>
+        <div class="cs-outro-actions" style="margin-top:2rem">
+          <a class="btn btn-primary" href="dashboard/index.html" target="_blank" rel="noopener">Explore the dashboard &#8599;</a>
+          <a class="link-arrow" href="../../index.html#work" data-portfolio-link>Back to work &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>&copy; <span id="year"></span> Karri Amrutha</span>
+    <span>Product &amp; UI/UX Designer, Hyderabad</span>
+  </div>
+</footer>
+
+<script src="../../assets/page-chrome.js"></script>
+</body>
+</html>

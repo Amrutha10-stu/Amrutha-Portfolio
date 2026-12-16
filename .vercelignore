@@ -22,3 +22,6 @@ assets/gallery/thumb/
 # site actually uses live in assets/playground/.
 chiblipainter.png
 chiblithinking.png
+
+# Internal analytics dashboard — never served
+/analytics/
